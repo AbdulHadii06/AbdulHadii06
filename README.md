@@ -56,7 +56,7 @@ Cybersecurity patch optimization system using dependency graphs, vulnerability i
 ## 📫 Connect With Me
 
 - **GitHub:** [@AbdulHadii06](https://github.com/AbdulHadii06)
-- **LinkedIn:** [(https://www.linkedin.com/in/abdulhadi2006/)]
+- **LinkedIn:** https://www.linkedin.com/in/abdulhadi2006/
 
 
 ### 🔐 Always Learning, Building & Securing
